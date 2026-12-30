@@ -19,6 +19,8 @@ I'm in third year at Queen's. I co-chair Queen's Web Development Club, where I r
 
 **New:** three [Mac apps in beta](https://github.com/zacfink/apps): mix songs on your trackpad, let your AI draw on your screen, and see what Claude Code is up to. More on [my site](https://zacfinkelstein.ca/apps/).
 
+**My AI setup, all day:** Claude Code builds. Antigravity (Gemini) does the research. Codex gives second opinions. Qwen runs on my Mac when something should stay private. They share one set of notes, [Brain](https://github.com/zacfink/brain).
+
 Python · TypeScript · React · Next.js · PyTorch · Supabase
 
 [zacfinkelstein.ca](https://zacfinkelstein.ca) · [LinkedIn](https://www.linkedin.com/in/zacfinkelstein) · [Instagram](https://www.instagram.com/zac.finkelstein/)
