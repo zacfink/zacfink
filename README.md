@@ -2,8 +2,6 @@
 
 I'm in third year at Queen's. I co-chair Queen's Web Development Club, where I rebuilt [qweb.dev](https://qweb.dev), and I'm a student intern at RBC Dominion Securities, where I built the AI agent my team uses every day.
 
-## Open source
-
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/zacfink/brain"><img src="https://raw.githubusercontent.com/zacfink/brain/main/docs/cover.png" alt="Brain"></a><br><b>Brain.</b> Notes you and your AI both read and write</td>
@@ -19,37 +17,7 @@ I'm in third year at Queen's. I co-chair Queen's Web Development Club, where I r
 </tr>
 </table>
 
-## Still building
-
-These work on my own Mac and phone. The code is private while I test them.
-
-<table>
-<tr>
-<td width="33%" valign="top"><img src="apps/roundtable.png" alt="Roundtable"><br><b>Roundtable.</b> Several AI models answer one question, then argue</td>
-<td width="33%" valign="top"><img src="apps/whiteboard.png" alt="Whiteboard"><br><b>Whiteboard.</b> Your AI draws in a window, and you draw back</td>
-<td width="33%" valign="top"><img src="apps/easy-ai.png" alt="Easy AI"><br><b>Easy AI.</b> Searches and answers from your files, all on your Mac</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><img src="apps/dispatch.png" alt="Dispatch"><br><b>Dispatch.</b> One box that picks which AI should answer</td>
-<td width="33%" valign="top"><img src="apps/ar-desk.png" alt="AR Desk"><br><b>AR Desk.</b> Mac windows that stand on playing cards</td>
-<td width="33%" valign="top"><img src="apps/scout.png" alt="Scout"><br><b>Scout.</b> Hold a button on your phone to talk to Claude on your Mac</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><img src="apps/set.png" alt="Set"><br><b>Set.</b> A DJ app you play on the trackpad</td>
-<td width="33%" valign="top"><img src="apps/themer.png" alt="Themer"><br><b>Themer.</b> A browser that repaints every site</td>
-<td width="33%" valign="top"><img src="apps/claude-status.png" alt="Claude Status"><br><b>Claude Status.</b> Shows what Claude Code is doing in your menu bar</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><img src="apps/wall.png" alt="Wall"><br><b>Wall.</b> A clock, a calendar and a pet for a projector</td>
-<td width="33%" valign="top"><img src="apps/copilot.png" alt="Copilot"><br><b>Copilot.</b> CarPlay with one big card instead of lots of buttons</td>
-<td width="33%" valign="top"><img src="apps/raised.png" alt="Raised"><br><b>Raised.</b> A neural network that grows up in a house</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><img src="apps/playroom.png" alt="Playroom"><br><b>Playroom.</b> Every UI piece I've made, on shelves</td>
-<td width="33%" valign="top"><img src="apps/boards.png" alt="Boards"><br><b>Boards.</b> Keeps every whiteboard your AI drew</td>
-<td width="33%" align="center"><b><a href="https://zacfinkelstein.ca/apps/">More about these on my site</a></b></td>
-</tr>
-</table>
+**New:** three [Mac apps in beta](https://github.com/zacfink/apps): mix songs on your trackpad, let your AI draw on your screen, and see what Claude Code is up to. More on [my site](https://zacfinkelstein.ca/apps/).
 
 Python · TypeScript · React · Next.js · PyTorch · Supabase
 
